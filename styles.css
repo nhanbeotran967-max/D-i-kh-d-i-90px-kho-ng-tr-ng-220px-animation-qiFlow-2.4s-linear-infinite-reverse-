@@ -1,0 +1,39 @@
+:root {
+  color: #5fffe2;
+  background: #071018;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(circle at center, rgba(95, 255, 226, 0.12), transparent 45%),
+    #071018;
+}
+
+.demo {
+  width: min(90vw, 800px);
+}
+
+.qi-wave {
+  display: block;
+  width: 100%;
+  filter: drop-shadow(0 0 10px rgba(95, 255, 226, 0.8));
+}
+
+.qi-wave-2 {
+  stroke-dasharray: 90 220;
+  animation: qiFlow 2.4s linear infinite reverse;
+}
+
+@keyframes qiFlow {
+  to {
+    stroke-dashoffset: -310;
+  }
+}
